@@ -18,3 +18,7 @@
             - run-p : parallel  
 
 
+📚 참고했던 사이트 
+- h1 태그는 문서당 한개만 있는 것이 왜 seo에 좋을까?  
+  - [2020년 seo 총정리 가이드 1- NXT](https://nxtseo.kr/seo/2020%EB%85%84-seo%EC%B4%9D%EC%A0%95%EB%A6%AC%EA%B0%80%EC%9D%B4%EB%93%9C-1)  
+  - [Bing webmaster 검사에서 h1 태그 2개이상일 경우 오류](https://bravosis.tistory.com/entry/2%EA%B0%9C-%EC%9D%B4%EC%83%81-h1-%ED%83%9C%EA%B7%B8-%EC%98%A4%EB%A5%98)

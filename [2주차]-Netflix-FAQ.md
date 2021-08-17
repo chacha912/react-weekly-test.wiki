@@ -9,4 +9,12 @@
 - CRA 프로젝트에서 sass를 사용하려면 설치가 필요하다.  
     - sass 설치 `npm i -D sass`  
     - sass 컴파일을 해야 하는 줄 알았는데, sass 파일 그대로 연결해도 알아서 컴파일해준다.  
-    - 컴파일 관련 package.json에 작성했던 것 메모로 남겨둔다. 
+    - 컴파일 관련 package.json에 작성했던 것 메모로 남겨둔다.  
+        - sass 컴파일 하기 `"sass": "sass ./index.scss:./index.css"`
+        - "watch:sass": "npm run sass -- --watch"
+        - "build:sass": "npm run sass -- --no-source-map"
+        - `npm-run-all` 라이브러리를 설치하면 npm 명령어들을 함께 실행할 수 있다. 
+            - run-s : sequentially  
+            - run-p : parallel  
+
+

@@ -1,0 +1,12 @@
+## Init project & Apply sass style 
+
+- css module, sass 스타일 적용 테스트   
+- CRA에서는 css modules 기능을 제공하고 있다. [CRA- Adding a CSS Modules Stylesheet](https://create-react-app.dev/docs/adding-a-css-modules-stylesheet)  
+- css modules 사용하기
+    - `import styles from './Button.module.css';`
+    - `<button className={styles.error}>Error Button</button>;`
+    - 컴파일 된 요소를 확인해보면 클래스명이 `[filename]_[classname]__[hash]` 로 적용된 것을 볼 수 있다. 해시값이 추가되기 때문에, 모듈을 사용하면 클래스명이 동일하더라도 중복 스타일이 적용되는 문제가 발생하지 않는다.  
+- CRA 프로젝트에서 sass를 사용하려면 설치가 필요하다.  
+    - sass 설치 `npm i -D sass`  
+    - sass 컴파일을 해야 하는 줄 알았는데, sass 파일 그대로 연결해도 알아서 컴파일해준다.  
+    - 컴파일 관련 package.json에 작성했던 것 메모로 남겨둔다. 
